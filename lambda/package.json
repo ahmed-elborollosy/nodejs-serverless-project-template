@@ -1,0 +1,11 @@
+{
+  "name": "my-service-lambda",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "aws-sdk": "^2.1500.0"
+  },
+  "scripts": {
+    "build": "npm install --production && zip -r ../dist/lambda/lambda.zip ."
+  }
+}
